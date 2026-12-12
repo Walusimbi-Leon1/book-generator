@@ -14,8 +14,6 @@ name: 📚 Book Generator
 # rate-limit us. Uses the owner PAT (GH_PAT) to create repos.
 
 on:
-  schedule:
-    - cron: "0 6 */4 * *"
   workflow_dispatch:
 
 permissions:
